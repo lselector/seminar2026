@@ -20,7 +20,7 @@ python3 .claude/skills/ai-news-digest/tools/extract_emails.py \
     --days 7 --out /tmp/ai_news_extract.txt
 ```
 
-Run it from the repository root. Defaults point at the
+Run it from the `seminar-work` repository root. Defaults point at the
 `___Medium_Twitter` folder of the `lev.selector@gmail.com`
 account in Thunderbird, so normally no other flags are
 needed. Thunderbird must keep that folder for offline use
@@ -109,7 +109,7 @@ more means sponsor content leaked in.
 
 ## Step 4: write the digest
 
-Save into the **`data` subdirectory** of the repository root
+Save into the **`data` subdirectory** of the `seminar-work` root
 as:
 
 ```

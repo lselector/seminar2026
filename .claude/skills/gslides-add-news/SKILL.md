@@ -6,12 +6,12 @@ description: Find this week's most important AI news and add it as new topics to
 # Add news to the live Google Slides deck
 
 The deck in Google Slides is the source of truth. You gather
-and write the news; `work/g2_add_news.py` decides what is new
-and places it. Read `work/README.md` once if you have not:
+and write the news; `g2_add_news.py` decides what is new
+and places it. Read `README.md` once if you have not:
 it holds the three rules (a fill freezes a box, nothing past
 the separator is written, the author's own boxes are theirs).
 
-Run every command from `work/`.
+Run every command from the repo root (`seminar-work/`).
 
 ## Step 1: make sure the deck exists
 

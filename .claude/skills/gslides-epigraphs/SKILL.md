@@ -5,7 +5,7 @@ description: Extract the text of the live Google Slides seminar deck and write 3
 
 # Write 30 epigraphs for the deck
 
-Run from `work/`. The rules are in `work/README.md`.
+Run from the repo root (`seminar-work/`). The rules are in `README.md`.
 Without a date the step works on this week's deck: on a
 Friday that is today's until 3 pm US Eastern (the seminar
 is over), then next week's. Say which deck the log names.
@@ -56,7 +56,7 @@ quote.
 
 ## Step 4: write the file
 
-Write `epigraphs.txt` in the current directory (`work/`),
+Write `epigraphs.txt` in the current directory (the repo root),
 one epigraph per line, no numbers, no blank lines, no other
 text. Overwrite the file if it exists. Check every line is
 70 characters or fewer.

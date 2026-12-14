@@ -5,7 +5,7 @@ description: Refresh the Tech Hiring slide of the live Google Slides seminar dec
 
 # Update the Tech Hiring slide
 
-Run from `work/`. The rules are in `work/README.md`.
+Run from the repo root (`seminar-work/`). The rules are in `README.md`.
 Without a date the step works on this week's deck: on a
 Friday that is today's until 3 pm US Eastern (the seminar
 is over), then next week's. Say which deck the log names.

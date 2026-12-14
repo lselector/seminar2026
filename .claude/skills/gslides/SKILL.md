@@ -18,4 +18,4 @@ When the user types `/gslides` (or asks to pick a `gslides` skill), **immediatel
   - `gslides-update-hiring — Refresh Tech Hiring stats (FRED/Indeed) and Dice Top 50 Skills`
   - `gslides-epigraphs — Extract deck text and generate 30 candidate epigraphs`
 
-Once the user clicks an option, read the corresponding `SKILL.md` in `.agents/skills/<skill-name>/SKILL.md` (or `/Users/levselector/Documents/GitHub/seminar/.claude/skills/<skill-name>/SKILL.md`) and execute its instructions from `/Users/levselector/Documents/GitHub/seminar/work`.
+Once the user clicks an option, read the corresponding `SKILL.md` in `.claude/skills/<skill-name>/SKILL.md` (or `.agents/skills/<skill-name>/SKILL.md`) of `/Users/levselector/Documents/GitHub/seminar-work` and execute its instructions from that directory.
